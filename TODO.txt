@@ -1,0 +1,5 @@
+-Obsługa zdarzeń w WPF (Click, SelectionChanged)
+-Właściwości klas (get, set, enkapsulacja)
+-Operacje na plikach TXT (System.IO)
+-Walidacja danych formularza
+-Obsługa błędów (try, catch)
